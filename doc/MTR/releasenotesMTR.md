@@ -1,5 +1,5 @@
 # Release notes
-(Updated November 23, 2026)
+(Updated December 8, 2026)
 
 **For Cisco collaboration devices for Microsoft Teams Rooms, Microsoft only supports RoomOS software that they have released on Teams Admin Center. RoomOS versions on the Stable channel are therefore not necessarily supported by Microsoft. See: [latest RoomOS software version supported by Microsoft](https://learn.microsoft.com/microsoftteams/devices/certified-hardware-android?tabs=firmware#cisco).**
 
@@ -59,6 +59,13 @@ For new features and capabilities supported on RoomOS with Control Hub registrat
 * [Release notes for RoomOS devices](https://help.webex.com/6ger7db/)
 * [What’s new in Control Hub](https://help.webex.com/u9dlxd/)
 
+# RoomOS 27.1.1.5 
+
+**December 8, 2026**
+
+### Fixed issues
+
+* CSCww17243 - Sharing static content through Miracast causes display color fringing and inconsistent white rendering between video frames.
 
 ## RoomOS 26.9.1.10
 

@@ -208,5 +208,10 @@
         "name": "27.0.1 November 2026",
         "active": 1,
         "lastUpdated": "2026-11-03T14:36:00.000Z"
+    },
+    {
+        "name": "27.1.1 December 2026",
+        "active": 1,
+        "lastUpdated": "2026-12-08T14:36:00.000Z"
     }
 ]
